@@ -1,4 +1,4 @@
-import { Component } from "react";
+import { Component, useState } from "react";
 import Container from "react-bootstrap/Container";
 
 export default class Projects extends Component {
@@ -22,7 +22,9 @@ export default class Projects extends Component {
               video transcripts, generates structured summaries using OpenAI,
               and optimizes performance and costs through asynchronous
               background processing and global caching.
+              <span className="project-tech"> — AWS Lambda, SQS, DynamoDB, S3, React, TypeScript</span>
             </li>
+
             <li className="project-item">
               <a
                 className="project-name"
@@ -30,10 +32,10 @@ export default class Projects extends Component {
               >
                 Life Calendar (Web Development):
               </a>
-              A re-frame application designed to visualise lifetime of a person
-              or a journey. By visualising time in a number of weeks, months or
-              years, this encourages regular reflection, sets goals, and reminds
-              you to be proud of yourself for what you’ve accomplished in life.
+              A visual timeline app that maps life in weeks, months, or years —
+              encouraging reflection, goal-setting, and appreciation of personal
+              growth and accomplishments.
+              <span className="project-tech"> — ClojureScript, Reagent, Re-frame</span>
             </li>
 
             <li className="project-item">
@@ -43,25 +45,10 @@ export default class Projects extends Component {
               >
                 Learning Timeline (Web Development):
               </a>
-              A full-stack Web App developed using Python, Django, React.js, and
-              Redux. It enables users to create, organize, and archive learning
-              notes, promoting effective self-paced learning and personal
-              development.
-            </li>
-
-            <li className="project-item">
-              <a
-                className="project-name"
-                href="https://github.com/PatrickHo-134/1problem-3languages"
-              >
-                1 Problem - 3 languages (Coding Challenge):
-              </a>
-              This repository contains solutions to challenges of Advent of Code
-              2020, written in 3 languages: Python, Javascript and Clojure. The
-              reason for the existence of this repo is to demonstrate how my
-              thinking process and coding style has significantly changed after
-              moving away from object-oriented programming to functional
-              programming for almost a year.
+              A full-stack Web App that enables users to create, organize, and
+              archive learning notes, promoting effective self-paced learning and
+              personal development.
+              <span className="project-tech"> — Python, Django, React.js, Redux, Heroku</span>
             </li>
 
             <li className="project-item">
@@ -69,10 +56,10 @@ export default class Projects extends Component {
                 className="project-name"
                 href="https://patrickho-134.github.io/spelling-bee-cljs-reagent/"
               >
-                New York Times' spelling bee (Web Development):
+                Spelling Bee (Web Development):
               </a>
-              This is a remade version of New York Times' spelling bee game
-              using Clojurescript, Reagent and Re-frame.
+              A remade version of the New York Times’ Spelling Bee game.
+              <span className="project-tech"> — ClojureScript, Reagent, Re-frame</span>
             </li>
 
             <li className="project-item">
@@ -80,87 +67,106 @@ export default class Projects extends Component {
                 className="project-name"
                 href="https://github.com/PatrickHo-134/puzzle-games"
               >
-                Puzzle games (Web Development):
+                Puzzle Games (Web Development):
               </a>
               A React application that features 3 popular games: tic tac toe,
               sudoku and crossword.
-            </li>
-
-            <li className="project-item">
-              <a
-                className="project-name"
-                href="https://github.com/PatrickHo-134/geographical-data-analysis/blob/master/Data_analysis_on_geographic_data.ipynb"
-              >
-                Depth To Basement Analysis and Prediction (Data Science
-                Project):
-              </a>
-              The goal of this project is to analyse a dataset provided by
-              Department of State Development (SA 2018) and buld a machine
-              learning model to predict the depth to basement rocks at a set
-              location in the Gawler Craton in South Australia.
-            </li>
-
-            <li className="project-item">
-              <a
-                className="project-name"
-                href="https://www.youtube.com/watch?v=vsg7V2Czzp0&ab_channel=%E5%BC%A0%E7%82%AB%E5%BE%B7"
-              >
-                SeekParking (Uni Project):
-              </a>
-              SeekParking is created to help users quickly find parking spaces
-              in Melbourne CBD. The App consists of important features such as
-              searching for available parking spaces close by a destination,
-              navigating to an exact parking location, filtering of parking
-              spaces based on parking time limits, setting alert for parking
-              completion time, finding their car after they parked and finding
-              possible available vacant car park at their arrival time. The app
-              can be downloaded from Google Play. User may need to register on
-              Google Play for downloading the application.
-            </li>
-
-            <li className="project-item">
-              <a
-                className="project-name"
-                href="https://github.com/PatrickHo-134/Vicroad-crash-visualisation-Shiny"
-              >
-                Visualisation of Road Crashes in Victoria, Australia (Data
-                Science project):
-              </a>
-              An interactive web application created by Shiny to visualise all
-              roads crashes in Victoria, Australia.
-            </li>
-
-            <li className="project-item">
-              <a
-                className="project-name"
-                href="https://github.com/PatrickHo-134/Data-analysis-challenge/tree/master"
-              >
-                Classifying News Articles using Machine Learning (Data Science
-                Project):
-              </a>
-              This project aims at finding a classifier that can classify news
-              articles into 24 classes with best possible accuracy. The dataset
-              in this project is a large set of news articles that are crawled
-              from a news website. The corpus contains 133,055 news articles in
-              total. 80% of news articles are randomly selected for training.
-              The other 20% are used for testing, the labels of which are
-              withheld.
-            </li>
-
-            <li className="project-item">
-              <a
-                className="project-name"
-                href="https://github.com/PatrickHo-134/covid19-analysis"
-              >
-                Data Analysis with Covid19 public dataset (Data Science
-                Project):
-              </a>
-              An attemp to make an exploratory data analysis on the open-source
-              dataset of Covid-19 from Johns Hopkins University.
+              <span className="project-tech"> — React</span>
             </li>
           </ul>
+
+          <OtherProjects />
         </Container>
       </section>
     );
   }
+}
+
+function OtherProjects() {
+  const [expanded, setExpanded] = useState(false);
+
+  return (
+    <div className="other-projects">
+      <button
+        className="other-projects-toggle"
+        onClick={() => setExpanded(!expanded)}
+        style={{ background: "none", border: "none", cursor: "pointer", padding: "0.5rem 0", color: "inherit", fontWeight: 600 }}
+      >
+        {expanded ? "▾ Hide older projects" : "▸ Show older projects"}
+      </button>
+
+      {expanded && (
+        <ul style={{ marginTop: "0.5rem" }}>
+          <li className="project-item">
+            <a
+              className="project-name"
+              href="https://github.com/PatrickHo-134/1problem-3languages"
+            >
+              1 Problem - 3 Languages (Coding Challenge):
+            </a>
+            Advent of Code 2020 solutions written in Python, JavaScript, and
+            Clojure — demonstrating how thinking and coding style evolves when
+            moving from OOP to functional programming.
+          </li>
+
+          <li className="project-item">
+            <a
+              className="project-name"
+              href="https://github.com/PatrickHo-134/geographical-data-analysis/blob/master/Data_analysis_on_geographic_data.ipynb"
+            >
+              Depth To Basement Analysis and Prediction (Data Science):
+            </a>
+            Analysed a dataset from the Department of State Development (SA
+            2018) and built a machine learning model to predict depth to
+            basement rocks in the Gawler Craton.
+          </li>
+
+          <li className="project-item">
+            <a
+              className="project-name"
+              href="https://www.youtube.com/watch?v=vsg7V2Czzp0&ab_channel=%E5%BC%A0%E7%82%AB%E5%BE%B7"
+            >
+              SeekParking (Uni Project):
+            </a>
+            A mobile app to help users find parking spaces in Melbourne CBD,
+            with features for nearby search, navigation, filtering by time
+            limits, and car-finding after parking.
+          </li>
+
+          <li className="project-item">
+            <a
+              className="project-name"
+              href="https://github.com/PatrickHo-134/Vicroad-crash-visualisation-Shiny"
+            >
+              Visualisation of Road Crashes in Victoria (Data Science):
+            </a>
+            An interactive Shiny web application visualising all road crashes in
+            Victoria, Australia.
+          </li>
+
+          <li className="project-item">
+            <a
+              className="project-name"
+              href="https://github.com/PatrickHo-134/Data-analysis-challenge/tree/master"
+            >
+              Classifying News Articles using Machine Learning (Data Science):
+            </a>
+            Built a classifier to categorise 133,055 news articles into 24
+            classes with best possible accuracy.
+          </li>
+
+          <li className="project-item">
+            <a
+              className="project-name"
+              href="https://github.com/PatrickHo-134/covid19-analysis"
+            >
+              Data Analysis with Covid-19 Public Dataset (Data Science):
+            </a>
+            Exploratory data analysis on the Johns Hopkins University
+            open-source Covid-19 dataset.
+          </li>
+        </ul>
+      )}
+    </div>
+  );
 }

@@ -18,7 +18,7 @@ export default class hero extends Component {
               loop={true}
               finishDelay={3000}
             >
-              <span className="typed">Full-stack Software Developer</span>
+              <span className="typed">Software Engineer</span>
             </Typist>
           </p>
         </div>

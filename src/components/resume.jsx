@@ -17,13 +17,14 @@ export default class Resume extends Component {
                 <h4>Phat Vinh Ho (Patrick)</h4>
                 <p>
                   <em>
-                    Fullstack Developer with proven experience in start-up
-                    environment and a passion for developing data-driven
-                    products. Experienced in functional and object-oriented
-                    programming with abilities to implement full-stack web
-                    development and data analytics. Quickly learn and master new
-                    technologies, successful working in both team and
-                    self-directed settings.
+                    Software Engineer with 5+ years of professional experience
+                    building scalable cloud-native backend systems and full-stack
+                    web applications. Proficient across multiple paradigms and
+                    languages (Go, Python, Clojure, JavaScript), with deep
+                    hands-on experience in microservices, serverless
+                    architecture, and event-driven systems on AWS and GCP.
+                    Committed to software engineering best practices: clean code,
+                    thorough code reviews, and clear technical documentation.
                   </em>
                 </p>
                 <ul>
@@ -106,7 +107,7 @@ export default class Resume extends Component {
                 </ul>
               </div>
               <div className="resume-item">
-                <h4>Software Developer</h4>
+                <h4>Software Engineer</h4>
                 <h5>June 2020 - February 2025</h5>
                 <p>
                   <em>
@@ -150,24 +151,17 @@ export default class Resume extends Component {
                 </p>
                 <ul>
                   <li>
-                    Developed website backend with Node.js, Express.js and
-                    PostgreSQL.
+                    Developed and maintained a RESTful API using Node.js and
+                    Express.js to support backend functionality for an IoT
+                    emergency detection solution in aged care facilities.
                   </li>
                   <li>
-                    Maintained and developed frontend’s core features with
-                    React.js
+                    Integrated machine learning models on NVIDIA Jetson Nano and
+                    built responsive UI components to deliver key technology
+                    outcomes.
                   </li>
                   <li>
-                    Implemented and evaluated machine learning algorithms in
-                    computer vision (intensively deployed OpenCV) and neural
-                    networks to determine application viability.
-                  </li>
-                  <li>
-                    Deployed machine learning algorithms in NVIDIA Jetson Nano.
-                  </li>
-                  <li>
-                    Identified new problem areas and researched technical
-                    details to build innovative products and solutions.
+                    Designed and managed data structures utilizing PostgreSQL.
                   </li>
                 </ul>
               </div>

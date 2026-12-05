@@ -25,109 +25,54 @@ export default class Skills extends Component {
             <h2>Skills</h2>
           </div>
 
-          {/* ======= Programming Section ======= */}
+          {/* ======= Languages & Frameworks ======= */}
           <div className="section-title">
-            <h3>Programming Skills</h3>
+            <h3>Languages &amp; Frameworks</h3>
           </div>
           <div className="row skills-content">
             <div className="col-lg-6">
+              <SkillProgressBar name="Go (Golang)" progressValue={85} />
               <SkillProgressBar name="Python" progressValue={80} />
-
-              <SkillProgressBar
-                name="Clojure / Clojurescripts"
-                progressValue={90}
-              />
-              <SkillProgressBar name="Javascript" progressValue={70} />
-
-              <SkillProgressBar name="R" progressValue={50} />
+              <SkillProgressBar name="Clojure / ClojureScript" progressValue={85} />
             </div>
-
             <div className="col-lg-6">
-              <SkillProgressBar
-                name="HTML5 / CSS4 / Bootstrap4"
-                progressValue={70}
-              />
-
-              <SkillProgressBar
-                name="Git / Github / Jira / Bitbucket"
-                progressValue={70}
-              />
-
-              <SkillProgressBar name="SQL (PostgreSQL)" progressValue={80} />
+              <SkillProgressBar name="JavaScript / TypeScript" progressValue={75} />
+              <SkillProgressBar name="SQL" progressValue={80} />
+              <SkillProgressBar name="React.js / Django" progressValue={75} />
             </div>
           </div>
 
           <br />
 
-          {/* ======= Development Section ======= */}
+          {/* ======= Cloud & Infrastructure ======= */}
           <div className="section-title">
-            <h3>Development Skills</h3>
+            <h3>Cloud &amp; Infrastructure</h3>
           </div>
           <div className="row skills-content">
             <div className="col-lg-6">
-              <SkillProgressBar name="React.js" progressValue={70} />
-              <SkillProgressBar name="Django" progressValue={70} />
+              <SkillProgressBar name="GCP (Cloud Run, Pub/Sub, BigQuery, Apigee)" progressValue={80} />
+              <SkillProgressBar name="AWS (Lambda, S3, RDS, EC2, DynamoDB, SQS)" progressValue={75} />
             </div>
-
             <div className="col-lg-6">
-              <SkillProgressBar
-                name="AWS / Heroku / Docker"
-                progressValue={70}
-              />
-
-              <SkillProgressBar
-                name="Agile Workflow Process"
-                progressValue={80}
-              />
+              <SkillProgressBar name="Docker" progressValue={75} />
+              <SkillProgressBar name="CI/CD (GitHub Actions, Bitbucket Pipelines)" progressValue={75} />
             </div>
           </div>
 
           <br />
 
-          {/* ======= Data Science Section ======= */}
+          {/* ======= Architecture & Practices ======= */}
           <div className="section-title">
-            <h3>Data Science Skills</h3>
+            <h3>Architecture &amp; Practices</h3>
           </div>
           <div className="row skills-content">
             <div className="col-lg-6">
-              <SkillProgressBar
-                name="Machine learning / Deep Learning"
-                progressValue={70}
-              />
-
-              <SkillProgressBar
-                name="Image Processing / Natural Language Processing"
-                progressValue={70}
-              />
+              <SkillProgressBar name="Microservices / Serverless Architecture" progressValue={80} />
+              <SkillProgressBar name="Event-Driven Applications / REST APIs" progressValue={80} />
             </div>
             <div className="col-lg-6">
-              <SkillProgressBar
-                name="Algorithms and data structures"
-                progressValue={80}
-              />
-            </div>
-          </div>
-          <br />
-          {/* ======= Additional skills ======= */}
-          <div className="section-title">
-            <h3>Additional Skills</h3>
-          </div>
-          <div className="row skills-content">
-            <div className="col-lg-6">
-              <SkillProgressBar name="UI Design" progressValue={60} />
-
-              <SkillProgressBar
-                name="Photoshop / Illustrator"
-                progressValue={60}
-              />
-
-              <SkillProgressBar name="Teamwork" progressValue={90} />
-            </div>
-
-            <div className="col-lg-6">
-              <SkillProgressBar name="Problem Solving" progressValue={80} />
-
-              <SkillProgressBar name="Time Management" progressValue={80} />
+              <SkillProgressBar name="PostgreSQL / DynamoDB" progressValue={80} />
+              <SkillProgressBar name="Agile Delivery / Code Reviews" progressValue={85} />
             </div>
           </div>
         </div>

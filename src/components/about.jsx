@@ -8,33 +8,34 @@ export default class About extends Component {
           <div className="section-title">
             <h2>About</h2>
             <p>
-              A data science enthusiast and a programmer who loves to build
-              data-driven products. I am detail-oriented and a team player who
-              enjoys working in a team to tackle challenging problems and create
-              fascinating software.
+              A Software Engineer with 5+ years of professional experience
+              building scalable backend systems and cloud-native applications.
+              I'm detail-oriented and thrive in collaborative teams, tackling
+              complex engineering challenges across the full stack.
             </p>
             <br />
             <p>What I can bring to the table:</p>
             <ul>
               <li>
-                <strong>Full stack development: </strong>I have hands-on
-                experience in building and designing interface for different
-                applications including websites and mobile apps.
+                <strong>Backend & Cloud Engineering: </strong>Experienced in
+                designing and maintaining RESTful APIs, serverless architectures,
+                and microservices on AWS and GCP — including Cloud Run, Lambda,
+                SQS, DynamoDB, and Apigee API Management.
               </li>
               <li>
-                <strong>Data science: </strong>I own a Master degree in Data
-                Science and have gone through many data science competitions
-                which helped me gain crucial understanding and skills in image
-                processing, natural language processing and applying predictive
-                modelling on different kinds of data.
+                <strong>Full Stack Development: </strong>Hands-on experience
+                building single-page web applications with React.js and
+                integrating them with robust backend services using Go, Python,
+                Clojure, and Django.
               </li>
             </ul>
             <br />
             <p>
-              As a Fullstack Developer, I try to learn and gain as much exposure as
-              possible to all aspects of software engineering. In my free time,
-              I also write blogs about things that I have learned and done. Head
-              toward my portfolio to see what I am working on!
+              I'm passionate about software engineering best practices —
+              clean code, meaningful code reviews, and clear technical
+              documentation. In my free time I build side projects and write
+              about things I've learned. Head to my portfolio to see what I'm
+              working on!
             </p>
           </div>
 
@@ -47,7 +48,7 @@ export default class About extends Component {
               />
             </div>
             <div className="col-lg-8 pt-4 pt-lg-0 content">
-              <h3>Full Stack Developer</h3>
+              <h3>Software Engineer</h3>
               <div className="row">
                 <div className="col-lg-6">
                   <ul>
@@ -84,9 +85,9 @@ export default class About extends Component {
 
                     <li>
                       <i className="icofont-rounded-right"></i>
-                      <strong>Other Website:</strong>{" "}
-                      <a href="https://patrickhoo.wixsite.com/diveindatascience">
-                        My Data Science Blog
+                      <strong>Blog:</strong>{" "}
+                      <a href="/blog">
+                        My Blog
                       </a>
                     </li>
                   </ul>
