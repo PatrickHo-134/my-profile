@@ -66,7 +66,6 @@ export default class Skills extends Component {
           <div className="row skills-content">
             <div className="col-lg-6">
               <SkillProgressBar name="React.js" progressValue={70} />
-              <SkillProgressBar name="Node.js" progressValue={50} />
               <SkillProgressBar name="Django" progressValue={70} />
             </div>
 
@@ -92,27 +91,6 @@ export default class Skills extends Component {
           <div className="row skills-content">
             <div className="col-lg-6">
               <SkillProgressBar
-                name="Data mining and statistical analysis"
-                progressValue={80}
-              />
-
-              <SkillProgressBar
-                name="Data wrangling and predictive modelling"
-                progressValue={90}
-              />
-
-              <SkillProgressBar
-                name="Data visualisation and reporting"
-                progressValue={90}
-              />
-
-              <SkillProgressBar
-                name="Azure Machine Learning Studio and HDInsight"
-                progressValue={50}
-              />
-            </div>
-            <div className="col-lg-6">
-              <SkillProgressBar
                 name="Machine learning / Deep Learning"
                 progressValue={70}
               />
@@ -121,7 +99,8 @@ export default class Skills extends Component {
                 name="Image Processing / Natural Language Processing"
                 progressValue={70}
               />
-
+            </div>
+            <div className="col-lg-6">
               <SkillProgressBar
                 name="Algorithms and data structures"
                 progressValue={80}
